@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <title>포트폴리오 | 손규원</title>
+    <meta
+      name="description"
+      content="모던한 분위기의 반응형 개인 포트폴리오 웹사이트. 프로젝트, 소개, 연락처를 한 페이지에서 확인하세요."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">본문 바로가기</a>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="홈으로">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name">Do it!</span>
+        </a>
+
+        <nav class="nav" aria-label="주 내비게이션">
+          <button class="nav-toggle" type="button" data-nav-toggle aria-controls="nav-menu" aria-expanded="false">
+            <span class="sr-only">메뉴 열기</span>
+            <span class="hamburger" aria-hidden="true"></span>
+          </button>
+
+          <div class="nav-menu" id="nav-menu" data-nav-menu>
+            <a class="nav-link" href="#projects">프로젝트</a>
+            <a class="nav-link" href="#about">소개</a>
+            <a class="nav-link" href="#contact">연락</a>
+            <a class="nav-cta" href="#contact">함께 일하기</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="top" class="hero">
+        <div class="hero-background" aria-hidden="true"></div>
+        <div class="container hero-content">
+          <div class="hero-copy">
+            <p class="badge">
+              <span class="dot" aria-hidden="true"></span>
+              프론트엔드 · UI 엔지니어
+            </p>
+            <h1 class="hero-title">
+              사용자 경험을 <span class="accent">깔끔하게</span> 설계하는<br />
+              모던 포트폴리오
+            </h1>
+            <p class="hero-desc">
+              빠르고 안정적인 웹을 만들기 위해 디자인 시스템, 접근성, 성능을 함께 고민합니다.
+              아래 프로젝트와 작업 방식, 그리고 연락처를 확인해 주세요.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">프로젝트 보기</a>
+              <a class="btn btn-ghost" href="#contact">연락하기</a>
+            </div>
+
+            <ul class="hero-stats" aria-label="요약 지표">
+              <li class="stat">
+                <span class="stat-num">3</span>
+                <span class="stat-label">프로젝트</span>
+              </li>
+              <li class="stat">
+                <span class="stat-num">A11y</span>
+                <span class="stat-label">접근성 우선</span>
+              </li>
+              <li class="stat">
+                <span class="stat-num">Fast</span>
+                <span class="stat-label">성능 최적화</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">프로젝트</h2>
+            <p class="section-desc">최근 작업 3개를 카드 형태로 정리했어요.</p>
+          </div>
+
+          <div class="grid cards">
+            <article class="card">
+              <div class="card-media gradient-1" role="img" aria-label="프로젝트 1 미리보기 이미지"></div>
+              <div class="card-body">
+                <h3 class="card-title">프로젝트 01 · 대시보드</h3>
+                <p class="card-desc">
+                  데이터 시각화 중심의 대시보드 UI. 테이블/차트/필터를 모듈화하여 확장성을 높였습니다.
+                </p>
+                <ul class="tags" aria-label="기술 스택">
+                  <li class="tag">HTML</li>
+                  <li class="tag">CSS</li>
+                  <li class="tag">JS</li>
+                </ul>
+                <div class="card-actions">
+                  <a class="link" href="#" aria-disabled="true">라이브 보기</a>
+                  <a class="link" href="#" aria-disabled="true">코드 보기</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media gradient-2" role="img" aria-label="프로젝트 2 미리보기 이미지"></div>
+              <div class="card-body">
+                <h3 class="card-title">프로젝트 02 · 랜딩 페이지</h3>
+                <p class="card-desc">
+                  모던한 타이포그래피와 인터랙션 중심의 랜딩. 스크롤 경험과 접근성을 동시에 챙겼습니다.
+                </p>
+                <ul class="tags" aria-label="기술 스택">
+                  <li class="tag">Responsive</li>
+                  <li class="tag">A11y</li>
+                  <li class="tag">Motion</li>
+                </ul>
+                <div class="card-actions">
+                  <a class="link" href="#" aria-disabled="true">라이브 보기</a>
+                  <a class="link" href="#" aria-disabled="true">코드 보기</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media gradient-3" role="img" aria-label="프로젝트 3 미리보기 이미지"></div>
+              <div class="card-body">
+                <h3 class="card-title">프로젝트 03 · 컴포넌트 키트</h3>
+                <p class="card-desc">
+                  버튼/폼/카드 등 반복 UI를 토큰 기반으로 정리한 미니 디자인 시스템. 유지보수가 쉬워집니다.
+                </p>
+                <ul class="tags" aria-label="기술 스택">
+                  <li class="tag">Design Tokens</li>
+                  <li class="tag">CSS</li>
+                  <li class="tag">Vanilla JS</li>
+                </ul>
+                <div class="card-actions">
+                  <a class="link" href="#" aria-disabled="true">라이브 보기</a>
+                  <a class="link" href="#" aria-disabled="true">코드 보기</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section section-alt">
+        <div class="container about">
+          <div class="section-head">
+            <h2 class="section-title">소개</h2>
+            <p class="section-desc">협업을 좋아하고, 작은 디테일이 큰 완성도를 만든다고 믿습니다.</p>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-card">
+              <h3 class="about-title">제가 중요하게 생각하는 것</h3>
+              <ul class="checklist">
+                <li>디자인 의도를 정확히 반영하는 컴포넌트 설계</li>
+                <li>접근성(A11y)과 키보드 내비게이션</li>
+                <li>빠른 로딩과 부드러운 인터랙션</li>
+                <li>읽기 쉬운 코드와 문서화</li>
+              </ul>
+            </div>
+            <div class="about-card">
+              <h3 class="about-title">작업 방식</h3>
+              <ol class="steps">
+                <li><strong>요구사항 정리</strong> · 목표와 범위를 명확히</li>
+                <li><strong>UI 구조화</strong> · 토큰/컴포넌트 기준 설계</li>
+                <li><strong>구현</strong> · 반응형/접근성/성능 함께 체크</li>
+                <li><strong>개선</strong> · 피드백 반영 및 반복</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Contact</h2>
+            <p class="section-desc">아래 폼으로 메시지를 보내주세요. (데모용: 실제 전송은 되지 않아요)</p>
+          </div>
+
+          <div class="contact-grid">
+            <form class="form" data-contact-form novalidate>
+              <div class="field">
+                <label for="name">이름</label>
+                <input id="name" name="name" type="text" autocomplete="name" placeholder="홍길동" required />
+                <p class="help" id="name-error" data-error-for="name" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="email">이메일</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  placeholder="you@example.com"
+                  required
+                />
+                <p class="help" id="email-error" data-error-for="email" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="message">메시지</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="어떤 프로젝트를 함께 하고 싶으신가요?"
+                  required
+                ></textarea>
+                <p class="help" id="message-error" data-error-for="message" aria-live="polite"></p>
+              </div>
+
+              <button class="btn btn-primary" type="submit">보내기</button>
+              <p class="form-note" data-form-note aria-live="polite"></p>
+            </form>
+
+            <aside class="contact-aside" aria-label="추가 연락 정보">
+              <div class="contact-card">
+                <h3 class="contact-title">빠른 링크</h3>
+                <ul class="contact-links">
+                  <li><a class="link" href="#" aria-disabled="true">GitHub</a></li>
+                  <li><a class="link" href="#" aria-disabled="true">LinkedIn</a></li>
+                  <li><a class="link" href="#" aria-disabled="true">Resume (PDF)</a></li>
+                </ul>
+              </div>
+
+              <div class="contact-card">
+                <h3 class="contact-title">작업 가능</h3>
+                <p class="muted">프리랜스/정규직/협업 모두 열려 있어요. 1~2일 내 회신을 목표로 합니다.</p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p class="muted">© <span data-year></span> 손규원. All rights reserved.</p>
+        <a class="to-top" href="#top">맨 위로</a>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
+
