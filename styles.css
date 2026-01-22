@@ -213,7 +213,7 @@ img {
 .hero-background {
   position: absolute;
   inset: 0;
-  background-image: url('https://images.unsplash.com/photo-1557683316-973673baf926?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+  background-image: url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -351,6 +351,18 @@ img {
   border-bottom: 1px solid rgba(255, 255, 255, 0.06);
 }
 
+/* 프로젝트 섹션 - 밝은 배경 */
+#projects {
+  background: linear-gradient(180deg, #f8f9fa, #ffffff);
+  color: #1a1a1a;
+}
+#projects .section-title {
+  color: #1a1a1a;
+}
+#projects .section-desc {
+  color: rgba(26, 26, 26, 0.7);
+}
+
 .section-head {
   display: flex;
   align-items: baseline;
@@ -391,27 +403,43 @@ img {
   background: rgba(255, 255, 255, 0.065);
 }
 
+/* 프로젝트 섹션의 카드 스타일 - 밝은 배경에 맞게 */
+#projects .card {
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+#projects .card:hover {
+  background: #fafafa;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.12);
+}
+
 .card-media {
   height: 160px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.10);
 }
+
+/* 프로젝트 섹션의 카드 미디어 영역 */
+#projects .card-media {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
 .gradient-1 {
-  background:
-    radial-gradient(240px 170px at 20% 30%, rgba(124, 92, 255, 0.60), transparent 60%),
-    radial-gradient(240px 170px at 80% 35%, rgba(25, 211, 255, 0.35), transparent 65%),
-    linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+  background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 .gradient-2 {
-  background:
-    radial-gradient(240px 170px at 25% 30%, rgba(25, 211, 255, 0.48), transparent 62%),
-    radial-gradient(240px 170px at 75% 35%, rgba(124, 92, 255, 0.42), transparent 66%),
-    linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+  background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 .gradient-3 {
-  background:
-    radial-gradient(260px 190px at 30% 45%, rgba(124, 92, 255, 0.58), transparent 62%),
-    radial-gradient(240px 170px at 70% 30%, rgba(25, 211, 255, 0.30), transparent 65%),
-    linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+  background-image: url('https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 .card-body {
@@ -426,6 +454,14 @@ img {
   margin: 0 0 12px;
   color: var(--muted);
   line-height: 1.6;
+}
+
+/* 프로젝트 섹션의 카드 텍스트 색상 */
+#projects .card-title {
+  color: #1a1a1a;
+}
+#projects .card-desc {
+  color: rgba(26, 26, 26, 0.7);
 }
 
 .tags {
@@ -445,6 +481,13 @@ img {
   color: rgba(255, 255, 255, 0.86);
 }
 
+/* 프로젝트 섹션의 태그 스타일 */
+#projects .tag {
+  background: rgba(124, 92, 255, 0.1);
+  border: 1px solid rgba(124, 92, 255, 0.2);
+  color: rgba(124, 92, 255, 0.9);
+}
+
 .card-actions {
   display: flex;
   gap: 14px;
@@ -462,6 +505,14 @@ img {
 .link[aria-disabled="true"] {
   opacity: 0.45;
   pointer-events: none;
+}
+
+/* 프로젝트 섹션의 링크 스타일 */
+#projects .link {
+  color: rgba(124, 92, 255, 0.9);
+}
+#projects .link:hover {
+  color: rgba(124, 92, 255, 1);
 }
 
 /* About */
